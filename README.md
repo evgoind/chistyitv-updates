@@ -9,9 +9,9 @@
 <!-- apk -->
 ### [Скачать Glass.apk](https://github.com/evgoind/chistyitv-updates/raw/refs/heads/community/Glass.apk)
 
-**0.1.1798662661-community** · [Контрольная сумма](SHA256SUMS) · Только ручная установка
+**0.1.1798666204-community** · [Контрольная сумма](SHA256SUMS) · Только ручная установка
 
-SHA-256 `6c4672e68c1db2d62a9a31df06fcdb4c4b6ea5b8a969997d4aa7e7b56f7e45d1`
+SHA-256 `6941a06c35a711680e1252458e9d697fcf7aa3b9fafa5f45bce4cf8a82887f98`
 
 ![Главный экран на тестовом устройстве](home.png)
 
