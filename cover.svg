@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="490" viewBox="0 0 1440 490" role="img" aria-label="Чистый ТВ. Glass Community. Домашний экран Android TV">
+<defs>
+<linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#081424"/><stop offset="1" stop-color="#1b3555"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#709de9" stop-opacity=".85"/><stop offset="1" stop-color="#224577" stop-opacity="0"/></radialGradient>
+<linearGradient id="water" x2="0" y2="1"><stop stop-color="#758bce"/><stop offset=".52" stop-color="#ffc0a6"/><stop offset=".54" stop-color="#b58ca1"/><stop offset="1" stop-color="#324b7d"/></linearGradient>
+<clipPath id="frame"><rect x="1016" y="140" width="237" height="184" rx="17"/></clipPath>
+</defs>
+<rect width="1440" height="490" rx="32" fill="url(#bg)"/>
+<ellipse cx="1065" cy="187" rx="580" ry="435" fill="url(#light)"/>
+<path d="M0 416 Q320 336 750 403 T1440 246V458Q1440 490 1408 490H32Q0 490 0 458Z" fill="#657ede" opacity=".09"/>
+<g fill="#f3f8ff" font-family="DejaVu Sans,Arial,sans-serif">
+<g transform="translate(79 88)" fill="none" stroke="#90d5ff" stroke-width="4" stroke-linecap="round"><rect width="54" height="36" rx="9"/><path d="M17 45h20M16 20l8 7 15-17"/></g>
+<text x="158" y="116" font-size="21" font-weight="bold" letter-spacing="4" fill="#a5daff">GLASS COMMUNITY</text>
+<text x="72" y="244" font-size="89" font-weight="bold" letter-spacing="-4">Чистый ТВ</text>
+<text x="78" y="307" font-size="30">Домашний экран для Android TV</text>
+<text x="79" y="395" font-size="22" fill="#b5cce6">Большие часы  ·  Фото  ·  Избранное</text>
+<rect x="661" y="72" width="636" height="364" rx="28" fill="#041224" opacity=".5"/>
+<rect x="661" y="61" width="636" height="364" rx="26" fill="#0c1a31" stroke="#88a8da" stroke-width="2"/>
+<rect x="674" y="74" width="610" height="338" rx="16" fill="url(#bg)"/>
+<text x="854" y="246" font-size="99" text-anchor="middle" letter-spacing="-5">20:45</text>
+<text x="854" y="284" font-size="17" text-anchor="middle" fill="#c6d9f1">24 декабря, четверг</text>
+<rect x="1016" y="94" width="237" height="32" rx="15" fill="#cbdbff" fill-opacity=".12"/>
+<g fill="none" stroke="#daedff" stroke-width="2"><circle cx="1046" cy="110" r="7"/><path d="M1046 105v6l4 2 M1081 104h14v11h-14z M1125 107q9-9 18 0m-15 4q6-6 12 0m-8 4h4 M1170 104l12 12m0-12-12 12m6-15v18"/><circle cx="1223" cy="110" r="8"/><circle cx="1223" cy="110" r="3"/></g>
+<g clip-path="url(#frame)"><rect x="1016" y="140" width="237" height="184" fill="url(#water)"/><circle cx="1163" cy="206" r="18" fill="#ffefc3"/><path d="M1016 198l50 18 36-10 45 26 106-19v24h-237Z" fill="#836f91"/><path d="M1016 190l68 34 47 17h-115M1253 177l-101 70h101" fill="#414c7b"/><path d="M1016 211l81 39-81 17M1253 204l-68 45 68 19" fill="#25345a"/><path d="M1142 246h35m-44 6h32m-19 8h29m-36 11h20" stroke="#ffd4bc" opacity=".8"/><path d="M1016 270q67 17 102 54h-102M1253 258l-115 66h115" fill="#122842"/></g>
+<rect x="706" y="345" width="82" height="45" rx="10" fill="#719cd0" stroke="white" stroke-width="3"/><rect x="799" y="345" width="82" height="45" rx="10" fill="#c87c79" /><rect x="892" y="345" width="82" height="45" rx="10" fill="#458997" /><rect x="985" y="345" width="82" height="45" rx="10" fill="#8279bb" /><rect x="1078" y="345" width="82" height="45" rx="10" fill="#b58a65" /><rect x="1171" y="345" width="82" height="45" rx="10" fill="#4d749c" />
+<path d="M741 358l16 10-16 10Z M834 361l14 7-14 7Z"/><g stroke="white" stroke-width="2.7" fill="none" stroke-linejoin="round"><circle cx="840" cy="368" r="14"/><path d="M925 375v-15l17-3v15M1015 358h22v18h-22z M1015 372l8-8 6 6 3-3 5 5M1107 357h24v18h-24zM1113 380h12M1201 358h8v8h-8zM1215 358h8v8h-8zM1201 371h8v8h-8zM1215 371h8v8h-8z"/></g></g></svg>
